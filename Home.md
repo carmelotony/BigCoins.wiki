@@ -1,0 +1,3 @@
+Welcome to the BigCoins wiki!
+
+We can put stuff here too.....
